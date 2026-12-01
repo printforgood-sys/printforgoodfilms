@@ -110,6 +110,12 @@
       .lang-switch button[aria-pressed="true"]{border:2px solid #111;padding:7px 11px;color:#111;font-weight:600}
       .lang-switch img{width:32px;height:24px;display:block}
       .film-gap{height:72px;border-top:1px solid #e0e0e0}
+      .film-split{display:flex;gap:48px;align-items:flex-start}
+      .film-split-poster{flex:0 0 300px}
+      .film-split-poster img{width:100%;display:block;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+      .film-split-text{flex:1;min-width:0}
+      .film-split-text .film-title{margin-top:0}
+      @media(max-width:720px){.film-split{flex-direction:column;gap:32px}.film-split-poster{flex:none;max-width:320px;margin:0 auto}}
       [data-l][hidden]{display:none!important}
     </style>
     <div class="page-hero">
@@ -136,14 +142,20 @@
       <p class="film-body" data-l="pt" lang="pt-BR" hidden>Há mais de uma década, o povo desta vila assumiu um papel silencioso e sagrado: vigiar as areias sob as estrelas, proteger ninhos ameaçados e inspirar as novas gerações a defenderem essas criaturas ancestrais.</p>
       <p class="film-body" data-l="en">In the Shadows is an intimate portrait of a community bound by quiet devotion, where fishermen, children, and elders share the same stretch of sand with sea turtles that have returned to these shores for generations, ensuring their ancient cycle continues.</p>
       <p class="film-body" data-l="pt" lang="pt-BR" hidden>"Entre Sombra" é um retrato íntimo e sensível de uma comunidade unida pela devoção ao mar, onde pescadores, crianças e anciãos compartilham o mesmo pedaço de areia com tartarugas que retornam a essas margens há séculos, mantendo vivo o ciclo eterno da vida.</p>
+      <p class="film-body" data-l="en"><a href="in-the-shadows.html">Read more →</a></p>
+      <p class="film-body" data-l="pt" lang="pt-BR" hidden><a href="in-the-shadows.html">Saiba mais →</a></p>
       <p class="film-meta" data-l="en">Status: In pre-production  ·  Last update: November 18, 2025</p>
       <p class="film-meta" data-l="pt" lang="pt-BR" hidden>Status: Em pré-produção  ·  Última atualização: 18 de novembro de 2025</p>
 
       <div class="film-gap" style="margin-top:72px"></div>
 
-      <img class="film-image" src="images/henry-land.jpg" alt="The Turtle Who Saw the World / A Tartaruga que Viu o Mundo">
-
-      <h2 class="film-title" data-l="en">The Turtle Who Saw the World</h2>
+      <div class="film-split">
+        <div class="film-split-poster">
+          <img class="film-poster" data-l="en" src="images/henry-poster-en.jpg" alt="Poster: The Turtle Who Saw the World, animated short film">
+          <img class="film-poster" data-l="pt" lang="pt-BR" hidden src="images/henry-poster-pt.jpg" alt="Pôster: A Tartaruga que Viu o Mundo, curta de animação">
+        </div>
+        <div class="film-split-text">
+          <h2 class="film-title" data-l="en">The Turtle Who Saw the World</h2>
       <h2 class="film-title" data-l="pt" lang="pt-BR" hidden>A Tartaruga que Viu o Mundo</h2>
       <span class="film-status" data-l="en">Animated short · In production</span>
       <span class="film-status" data-l="pt" lang="pt-BR" hidden>Curta de animação · Em produção</span>
@@ -151,6 +163,10 @@
       <p class="film-body" data-l="pt" lang="pt-BR" hidden>Nascida em uma praia da Bahia, uma tartaruga marinha curiosa sai em busca de uma vista melhor do mundo.</p>
       <p class="film-body" data-l="en">An animated short and companion film to <em>In the Shadows</em>.</p>
       <p class="film-body" data-l="pt" lang="pt-BR" hidden>Um curta de animação e filme companheiro de "Entre Sombra".</p>
+      <p class="film-body" data-l="en"><a href="henry.html">Read more →</a></p>
+      <p class="film-body" data-l="pt" lang="pt-BR" hidden><a href="henry.html">Saiba mais →</a></p>
+        </div>
+      </div>
 
     </div>
 

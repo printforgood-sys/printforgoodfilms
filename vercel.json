@@ -1,5 +1,16 @@
 {
   "rewrites": [
-    { "source": "/ai", "destination": "/ai.html" }
+    {
+      "source": "/ai",
+      "destination": "/ai.html"
+    },
+    {
+      "source": "/henry",
+      "destination": "/henry.html"
+    },
+    {
+      "source": "/in-the-shadows",
+      "destination": "/in-the-shadows.html"
+    }
   ]
 }
